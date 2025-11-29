@@ -1,0 +1,74 @@
+body {background-color: #0d0d0d;}
+.card-group {width: 100%;}
+.card {border: none !important;
+;overflow: hidden;}
+.card img{width: 100%;}
+.ah {background-color: black;}
+.mov-info {position: absolute;
+top: 0;
+bottom: 0;
+right: 0;
+left: 0;
+background-color: black;
+opacity: 0;
+transition: all 0.5s;
+padding: 20px;}
+.card:hover .mov-info {opacity: 0.7 ;
+}
+
+.card img {transition: all 0.5s;
+}
+.card:hover img {transform: scale(1.2) rotate(4.5deg);
+}
+input {text-align: center; 
+background-color: #0d0d0d !important;
+border: none !important;
+border-bottom: solid 2px white !important;
+}
+::placeholder {color: #6c757d !important;}
+.form-control:focus {outline: none !important;
+box-shadow: none !important;}
+button {transition: all 0.2s;}
+button:hover {background-color: white !important;
+color: black !important;}
+.navbar {width: 60px;}
+.navbar img {width: 30px !important; }
+.navbar-toggler {
+  border: none;          
+  box-shadow: none;      
+  background: transparent; 
+}
+.navbar-nav a:hover {color: #dc3545 !important;}
+
+.navbar-toggler:hover,
+.navbar-toggler:focus {
+  background: transparent; 
+  box-shadow: none;       
+}
+.bb {border: 2px white solid !important; 
+text-align: start !important;
+color: white !important;}
+.offcanvas-start {
+  width: 280px !important;  
+}
+
+.contact input {color: white !important;}
+.navbar-toggler {background-color: white !important;}
+.offcanvas-body {color: white ;
+background-color: black ;
+
+}
+.offcanvas-body a {color: white !important;}
+
+  
+@media (max-width: 768px) {
+ .navbar {background-color: transparent !important;
+
+}
+
+.imgg {display: none !important;}
+.icns-nav {display: none !important;}
+}
+
+
+
